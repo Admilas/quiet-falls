@@ -74,6 +74,18 @@
   .promise-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; margin-top:32px;}
   .promise-grid h3{color:var(--fern); font-size:1.05rem; margin-bottom:8px;}
   .promise-grid p{font-size:.95rem;}
+  .club-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px; margin-top:8px;}
+  .tier{background:var(--card); border:1px solid #ddd5bf; border-radius:16px; padding:28px; display:flex; flex-direction:column;}
+  .tier.featured{border:2px solid var(--accent); position:relative;}
+  .tier .seats{position:absolute; top:-13px; right:18px; background:var(--accent); color:#fff; font-size:.78rem; letter-spacing:.06em; padding:3px 12px; border-radius:999px;}
+  .tier h3{font-size:1.3rem; font-weight:normal; color:var(--forest); margin-bottom:2px;}
+  .tier .who{font-size:.9rem; color:var(--fern); margin-bottom:14px;}
+  .tier .cost{font-size:1.5rem; color:var(--forest); margin-bottom:16px;}
+  .tier .cost span{font-size:.9rem; color:#4a5245;}
+  .tier ul{list-style:none; margin-bottom:22px;}
+  .tier li{font-size:.95rem; color:#4a5245; padding:5px 0 5px 20px; position:relative;}
+  .tier li::before{content:'—'; position:absolute; left:0; color:var(--fern);}
+  .tier .btn{text-align:center; margin-top:auto;}
   .posts{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px;}
   .post{border-top:3px solid var(--fern); padding-top:16px;}
   .post .date{font-size:.82rem; letter-spacing:.08em; color:#8a8d7c; text-transform:uppercase;}
@@ -97,6 +109,7 @@
   <a class="logo" href="index.html">Quiet Falls</a>
   <nav>
     <a href="#guides">Guides</a>
+    <a href="#club">Club</a>
     <a href="#areas">Areas</a>
     <a href="#how">How It Works</a>
     <a href="#journal">Journal</a>
@@ -181,10 +194,10 @@
           <span class="tag">🏊 Swim hole</span>
           <span class="tag">✨ Something else</span>
           <span class="tag">⛰ Difficulty: Hard</span>
-<span class="tag">🥾 4.5 mi round trip</span>
+          <span class="tag">🥾 4.5 mi round trip</span>
           <span class="tag">☀ Best: Jun–Sep</span>
           <span class="tag">🌲 Hammock: No</span>
-<span class="tag">● Coming soon</span>
+          <span class="tag">● Coming soon</span>
         </div>
         <div class="copies">
           <div class="copies-label"><span>15 copies total</span><span>Opens soon</span></div>
@@ -266,6 +279,58 @@
   </div>
 </section>
 
+<section id="club" style="padding-top:0;">
+  <h2>The Quiet Club</h2>
+  <p class="section-intro">A membership for people who'd rather be first in line than first to the trailhead. Seats are capped, just like the guides: member copies come out of each guide's print run, every guide still retires, and when the seats are gone, the club closes. Members pick the tier that matches how they actually adventure.</p>
+  <div class="club-grid">
+
+    <div class="tier">
+      <h3>Roadside</h3>
+      <p class="who">Easy spots, short walks, big payoffs</p>
+      <p class="cost">$7<span> / month</span></p>
+      <ul>
+        <li>First access to every Easy guide, 24 hours before public sale</li>
+        <li>Member copies reserved out of each guide's cap</li>
+        <li>Member-only journal extras and new-area announcements</li>
+        <li>150 seats, then this tier closes</li>
+      </ul>
+      <a class="btn" href="#signup">Join the waitlist</a>
+    </div>
+
+    <div class="tier">
+      <h3>Adventurous</h3>
+      <p class="who">Moderate hikes and off-trail finishes</p>
+      <p class="cost">$14<span> / month</span></p>
+      <ul>
+        <li>Everything in Roadside</li>
+        <li>First access to Moderate guides too, 48 hours before public sale</li>
+        <li>Seasonal condition updates on guides you own (high water, washouts, closures)</li>
+        <li>Vote on which area gets scouted next</li>
+        <li>75 seats, then this tier closes</li>
+      </ul>
+      <a class="btn" href="#signup">Join the waitlist</a>
+    </div>
+
+    <div class="tier featured">
+      <span class="seats">25 SEATS ONLY</span>
+      <h3>Most Adventurous</h3>
+      <p class="who">Hard, technical, and worth it</p>
+      <p class="cost">$24<span> / month</span></p>
+      <ul>
+        <li>Everything in Adventurous</li>
+        <li>First access to Hard and technical guides, a full 72 hours before public sale</li>
+        <li>Pre-trip condition re-checks: ask before you go and we'll tell you what we know about current water and access</li>
+        <li>Route and gear notes beyond the guide: scramble beta, rope lengths, seasonal windows</li>
+        <li>First claim on retired-guide re-verification trips and new-area scouting reports</li>
+        <li>25 seats, then this tier closes for good</li>
+      </ul>
+      <a class="btn" href="#signup">Join the waitlist</a>
+    </div>
+
+  </div>
+  <p style="margin-top:22px; font-size:.92rem; color:#4a5245;">The club opens when payments launch. Joining the email list below is the waitlist — founding members get first claim on seats, in the order they signed up.</p>
+</section>
+
 <div class="promise" id="promise">
   <div class="promise-inner">
     <h2>The Quiet Promise</h2>
@@ -318,7 +383,7 @@
   </div>
 </section>
 
-<section style="padding-top:0;">
+<section id="signup" style="padding-top:0;">
   <div class="signup">
     <h2>New guides sell out fast</h2>
     <p>Join the list and you'll hear about new waterfalls before they're announced anywhere else. One email per release, no noise.</p>
