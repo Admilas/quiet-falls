@@ -4,7 +4,7 @@ Three steps:
 
 1. **Copy the `example` folder** and rename it for the spot (e.g. `falls-03-cedar-staircase`).
 2. **Fill in `guide-info.txt`** in that folder — name, area, tags (type, difficulty,
-   distance, season, swim), price copies, and the text sections: about, public directions,
+   distance, season, swim, hammock), price copies, and the text sections: about, public directions,
    secret directions, challenges, bring list. Drop your photos in the same folder and put
    their filenames in `photo1:` / `photo2:` (strip GPS data from photos first).
 3. **Build the PDF.** Either ask Muse ("build Falls No. 03 from this folder, classic

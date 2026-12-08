@@ -16,6 +16,7 @@ The guide-info.txt format:
   distance: 3.2 mi round trip
   season: May–Oct
   swim: No                   (Yes / No)
+  hammock: Yes               (Yes / No — are there good trees for a hammock?)
   copies: 25
   photo1: cedar-main.jpg     (optional — a placeholder box is used if missing)
   photo2: cedar-pool.jpg     (optional, field style uses it; classic ignores it)
@@ -147,6 +148,7 @@ def glance_rows(f):
         ("Difficulty", f.get("difficulty", "—")),
         ("Distance", f.get("distance", "—")),
         ("Swimming", f.get("swim", "—")),
+        ("Hammock spot", f.get("hammock", "—")),
         ("Best season", f.get("season", "—")),
         ("Copies", f"{f.get('copies', '—')} ever, then retired"),
     ]
