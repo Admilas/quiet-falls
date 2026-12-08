@@ -1,0 +1,35 @@
+name: Falls No. __ — Your Falls Name Here
+area: Area Name, WA
+type: Waterfall + Swim hole
+difficulty: Moderate
+distance: 0.0 mi round trip
+season: May–Sep
+swim: Yes
+copies: 25
+photo1: your-main-photo.jpg
+photo2: your-second-photo.jpg
+
+[about]
+Write 3–5 sentences about the spot. What it looks like, why it stays empty, the feel of
+the place. No exact location details here — this part is safe to read anywhere.
+
+[directions-public]
+The general approach anyone could figure out: the road, the valley, the public trail
+for the first stretch. Keep the actual secret for the section below.
+
+[directions-secret]
+Parking: exact pullout or lot (this renders as an image in the PDF)
+Turnoff: the unmarked turn, described landmark by landmark
+Final approach: the last stretch to the water
+
+[challenges]
+- The hardest part of the route, honestly stated
+- Water / weather risk specific to this spot
+- Anything else: no signal, slippery rock, high water, parking limits
+
+[bring]
+- Water shoes
+- Towel and a dry bag
+- More drinking water than you think
+- A trash bag, to leave it cleaner than you found it
+
