@@ -37,6 +37,24 @@ retired forever, so the places never get over-popularized.
   spots. Keep exact locations out of the public pages — region + hike stats only.
   Strip EXIF/GPS data from photos before uploading them.
 
+## Tags — how to set them
+
+Every listing has a row of tag chips. To change them, open the page's HTML file, find the
+`<!-- TAGS ... -->` comment above the card, and edit the words inside the `<span class="tag">`
+chips. Add or remove whole chip lines to add or remove tags. Keep to these standard values
+so listings stay consistent (and can become filters/search later):
+
+- **Type** (one or more): `💧 Waterfall` · `🏊 Swim hole` · `🌊 Creek / river spot` · `🏞 Lake` · `✨ Something else`
+- **Difficulty** (exactly one): `⛰ Difficulty: Easy` · `⛰ Difficulty: Moderate` · `⛰ Difficulty: Hard`
+- **Distance**: `🥾 X.X mi round trip`
+- **Swimming**: covered by the `🏊 Swim hole` type chip, or `🚫 No swimming` when there is none
+- **Best season**: `☀ Best: Jun–Sep` (use month abbreviations)
+- **Status** (exactly one): `● Open` (class `tag status-open`) · `● Retired` (class `tag status-retired`) · `● Coming soon` (class `tag`)
+- **Area** is set by which area page the card lives on (Olympics / North Cascades /
+  Central Cascades / South Cascades) and by the region line under the title.
+
+The same tags appear in each guide PDF's "trip at a glance" section — keep the two in sync.
+
 ## Placeholders to replace
 
 - Site name "Quiet Falls" (working title — appears in `index.html` and `guide.html`)

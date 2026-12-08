@@ -23,6 +23,10 @@
   .guide-body h3{font-size:1.3rem; font-weight:normal; color:var(--forest); margin-bottom:4px;}
   .region{font-size:.85rem; letter-spacing:.08em; color:var(--fern); text-transform:uppercase; margin-bottom:12px;}
   .facts{font-size:.92rem; color:#4a5245; margin-bottom:16px;}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:16px;}
+  .tag{background:#eef2e6; border:1px solid #cfd8bd; color:var(--moss); font-size:.78rem; padding:3px 10px; border-radius:999px; white-space:nowrap;}
+  .tag.status-open{background:#e3efe0; border-color:#a9c39a; color:var(--forest);}
+  .tag.status-retired{background:#e8e2cf; border-color:#c9c0a4; color:#7a7458;}
   .facts span{display:inline-block; margin-right:14px;}
   .copies{margin-top:auto;}
   .copies-label{font-size:.85rem; color:#4a5245; display:flex; justify-content:space-between; margin-bottom:6px;}
@@ -61,7 +65,15 @@
       <div class="guide-body">
         <h3>Falls No. 01 — The Fern Grotto</h3>
         <p class="region">North Cascades Foothills, WA</p>
-        <p class="facts"><span>🥾 2.4 mi round trip</span><span>Moderate</span><span>Swim: yes, cold</span></p>
+        <!-- TAGS: edit the chips below — standard values are listed in the README -->
+        <div class="tags">
+          <span class="tag">💧 Waterfall</span>
+          <span class="tag">🏊 Swim hole</span>
+          <span class="tag">⛰ Difficulty: Moderate</span>
+          <span class="tag">🥾 2.4 mi round trip</span>
+          <span class="tag">☀ Best: May–Sep</span>
+          <span class="tag status-open">● Open</span>
+        </div>
         <div class="copies">
           <div class="copies-label"><span>17 of 25 copies left</span><span>Then retired</span></div>
           <div class="bar"><i style="width:68%"></i></div>
@@ -76,7 +88,14 @@
       <div class="guide-body">
         <h3>Falls No. 00 — The First Falls</h3>
         <p class="region">Mount Baker Area, WA</p>
-        <p class="facts"><span>🥾 3.8 mi round trip</span><span>Hard</span><span>Swim: no</span></p>
+        <!-- TAGS: edit the chips below — standard values are listed in the README -->
+        <div class="tags">
+          <span class="tag">💧 Waterfall</span>
+          <span class="tag">⛰ Difficulty: Hard</span>
+          <span class="tag">🥾 3.8 mi round trip</span>
+          <span class="tag">🚫 No swimming</span>
+          <span class="tag status-retired">● Retired</span>
+        </div>
         <div class="copies">
           <div class="copies-label"><span>All 25 copies sold</span><span>Gone for good</span></div>
           <div class="bar"><i style="width:0%"></i></div>

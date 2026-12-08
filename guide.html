@@ -15,6 +15,9 @@
   .crumb{font-size:.88rem; color:#8a8d7c; margin-bottom:14px;}
   h1{font-size:2.4rem; font-weight:normal; color:var(--forest); line-height:1.2;}
   .region{letter-spacing:.08em; color:var(--fern); text-transform:uppercase; font-size:.9rem; margin:8px 0 24px;}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin:-12px 0 24px;}
+  .tag{background:#eef2e6; border:1px solid #cfd8bd; color:var(--moss); font-size:.8rem; padding:3px 11px; border-radius:999px; white-space:nowrap;}
+  .tag.status-open{background:#e3efe0; border-color:#a9c39a; color:var(--forest);}
   .hero-img{width:100%; border-radius:16px; display:block; margin-bottom:32px;}
   .layout{display:grid; grid-template-columns:1fr 320px; gap:36px; align-items:start;}
   @media (max-width:760px){ .layout{grid-template-columns:1fr;} }
@@ -45,6 +48,15 @@
   <p class="crumb"><a href="index.html#guides">Guides</a> / Falls No. 01</p>
   <h1>Falls No. 01 — The Fern Grotto</h1>
   <p class="region">North Cascades Foothills, WA</p>
+  <!-- TAGS: edit the chips below — standard values are listed in the README -->
+  <div class="tags">
+    <span class="tag">💧 Waterfall</span>
+    <span class="tag">🏊 Swim hole</span>
+    <span class="tag">⛰ Difficulty: Moderate</span>
+    <span class="tag">🥾 2.4 mi round trip</span>
+    <span class="tag">☀ Best: May–Sep</span>
+    <span class="tag status-open">● Open</span>
+  </div>
   <img class="hero-img" src="assets/falls-01.webp" alt="A waterfall inside a fern covered grotto">
 
   <div class="layout">
