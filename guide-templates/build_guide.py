@@ -149,6 +149,8 @@ def glance_rows(f):
         ("Distance", f.get("distance", "—")),
         ("Swimming", f.get("swim", "—")),
         ("Hammock spot", f.get("hammock", "—")),
+        ("Crowd level", f.get("crowds", "—")),
+        ("Cliff jumping", f.get("cliff", "—")),
         ("Best season", f.get("season", "—")),
         ("Copies", f"{f.get('copies', '—')} ever, then retired"),
     ]
