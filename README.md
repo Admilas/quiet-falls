@@ -48,6 +48,7 @@ so listings stay consistent (and can become filters/search later):
 - **Difficulty** (exactly one): `⛰ Difficulty: Easy` · `⛰ Difficulty: Moderate` · `⛰ Difficulty: Hard`
 - **Distance**: `🥾 X.X mi round trip`
 - **Swimming**: covered by the `🏊 Swim hole` type chip, or `🚫 No swimming` when there is none
+- **Hammock** (exactly one): `🌲 Hammock: Yes` · `🌲 Hammock: No` — whether the spot has good trees for hanging a hammock
 - **Best season**: `☀ Best: Jun–Sep` (use month abbreviations)
 - **Status** (exactly one): `● Open` (class `tag status-open`) · `● Retired` (class `tag status-retired`) · `● Coming soon` (class `tag`)
 - **Area** is set by which area page the card lives on (Olympics / North Cascades /
