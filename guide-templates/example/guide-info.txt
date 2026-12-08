@@ -5,6 +5,7 @@ difficulty: Moderate
 distance: 0.0 mi round trip
 season: May–Sep
 swim: Yes
+hammock: Yes
 copies: 25
 photo1: your-main-photo.jpg
 photo2: your-second-photo.jpg
@@ -32,4 +33,3 @@ Final approach: the last stretch to the water
 - Towel and a dry bag
 - More drinking water than you think
 - A trash bag, to leave it cleaner than you found it
-
