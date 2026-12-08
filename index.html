@@ -32,6 +32,13 @@
   .step h3{font-size:1.15rem; margin-bottom:8px; color:var(--forest);}
   .step p{font-size:.95rem; color:#4a5245;}
   .guides{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:28px;}
+  .areas{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:24px;}
+  .area-card{position:relative; border-radius:16px; overflow:hidden; display:block; text-decoration:none; min-height:210px;}
+  .area-card img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;}
+  .area-card::after{content:''; position:absolute; inset:0; background:linear-gradient(to top, rgba(20,30,22,.82), rgba(20,30,22,.05) 60%);}
+  .area-info{position:absolute; z-index:2; left:0; right:0; bottom:0; padding:18px 20px; color:#fff;}
+  .area-info h3{font-size:1.35rem; font-weight:normal;}
+  .area-info p{font-size:.88rem; color:var(--sand);}
   .guide-card{background:var(--card); border:1px solid #ddd5bf; border-radius:16px; overflow:hidden; display:flex; flex-direction:column;}
   .guide-card img{width:100%; height:230px; object-fit:cover; display:block;}
   .guide-body{padding:22px; display:flex; flex-direction:column; flex:1;}
@@ -80,6 +87,7 @@
   <a class="logo" href="index.html">Quiet Falls</a>
   <nav>
     <a href="#guides">Guides</a>
+    <a href="#areas">Areas</a>
     <a href="#how">How It Works</a>
     <a href="#journal">Journal</a>
     <a href="#promise">The Promise</a>
@@ -113,6 +121,29 @@
       <h3>Go, and keep it quiet</h3>
       <p>Buyers agree to the Quiet Promise: no geotagging, no posting coordinates, no sharing the guide. Leave the place exactly as you found it.</p>
     </div>
+  </div>
+</section>
+
+<section id="areas" style="padding-top:0;">
+  <h2>Browse by area</h2>
+  <p class="section-intro">Every guide lives under one of four areas. Pick a region to see what's open there, what's retired, and what's coming next.</p>
+  <div class="areas">
+    <a class="area-card" href="olympics.html">
+      <img src="assets/falls-02.webp" alt="Olympic Peninsula swimming hole">
+      <div class="area-info"><h3>Olympics</h3><p>Rainforest rivers &amp; deep pools · 1 guide open</p></div>
+    </a>
+    <a class="area-card" href="north-cascades.html">
+      <img src="assets/falls-01.webp" alt="North Cascades waterfall grotto">
+      <div class="area-info"><h3>North Cascades</h3><p>Granite &amp; glacier water · 1 guide open, 1 retired</p></div>
+    </a>
+    <a class="area-card" href="central-cascades.html">
+      <img src="assets/central-cascades.webp" alt="Central Cascades waterfall gorge">
+      <div class="area-info"><h3>Central Cascades</h3><p>I-90 &amp; Highway 2 country · First guide in the works</p></div>
+    </a>
+    <a class="area-card" href="south-cascades.html">
+      <img src="assets/south-cascades.webp" alt="South Cascades waterfall">
+      <div class="area-info"><h3>South Cascades</h3><p>Volcano country · First guide in the works</p></div>
+    </a>
   </div>
 </section>
 

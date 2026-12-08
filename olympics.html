@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olympics · Quiet Falls</title>
+<style>
+  :root{ --forest:#1d2b22; --moss:#3c5a45; --fern:#6f9a7d; --cream:#f3efe4; --sand:#e5ddc8; --ink:#22271f; --accent:#c98f3d; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; color:var(--ink); background:var(--cream); line-height:1.6;}
+  header{display:flex; justify-content:space-between; align-items:center; padding:20px 32px; background:var(--forest);}
+  .logo{font-size:1.4rem; letter-spacing:.14em; color:#fff; text-decoration:none; font-variant:small-caps;}
+  nav a{color:#fff; text-decoration:none; margin-left:22px; font-size:.95rem;}
+  .banner{position:relative; height:300px; background:url('assets/falls-02.webp') center/cover no-repeat; display:flex; align-items:flex-end;}
+  .banner::after{content:''; position:absolute; inset:0; background:linear-gradient(to top, rgba(20,30,22,.78), rgba(20,30,22,.05) 60%);}
+  .banner h1{position:relative; z-index:2; color:#fff; font-weight:normal; font-size:2.6rem; padding:28px 32px;}
+  main{max-width:1120px; margin:0 auto; padding:44px 32px 72px;}
+  .intro{max-width:660px; color:#4a5245; margin-bottom:40px;}
+  .guides{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:28px;}
+  .guide-card{background:#fff; border:1px solid #ddd5bf; border-radius:16px; overflow:hidden; display:flex; flex-direction:column;}
+  .guide-card img{width:100%; height:230px; object-fit:cover; display:block;}
+  .guide-body{padding:22px; display:flex; flex-direction:column; flex:1;}
+  .guide-body h3{font-size:1.3rem; font-weight:normal; color:var(--forest); margin-bottom:4px;}
+  .region{font-size:.85rem; letter-spacing:.08em; color:var(--fern); text-transform:uppercase; margin-bottom:12px;}
+  .facts{font-size:.92rem; color:#4a5245; margin-bottom:16px;}
+  .facts span{display:inline-block; margin-right:14px;}
+  .copies{margin-top:auto;}
+  .copies-label{font-size:.85rem; color:#4a5245; display:flex; justify-content:space-between; margin-bottom:6px;}
+  .bar{height:8px; background:#e8e2cf; border-radius:99px; overflow:hidden; margin-bottom:16px;}
+  .bar i{display:block; height:100%; background:var(--accent);}
+  .buy{display:flex; justify-content:space-between; align-items:center;}
+  .price{font-size:1.3rem; color:var(--forest);}
+  .btn{background:var(--forest); color:#fff; padding:11px 22px; border-radius:999px; text-decoration:none; font-size:.95rem; display:inline-block;}
+  footer{background:var(--forest); color:#9db3a2; text-align:center; padding:30px 20px; font-size:.9rem;}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">Quiet Falls</a>
+  <nav>
+    <a href="olympics.html">Olympics</a>
+    <a href="north-cascades.html">North Cascades</a>
+    <a href="central-cascades.html">Central Cascades</a>
+    <a href="south-cascades.html">South Cascades</a>
+  </nav>
+</header>
+
+<div class="banner"><h1>Olympics</h1></div>
+
+<main>
+  <p class="intro">Rainforest country. The Olympic Peninsula's river valleys hide some of the best swimming holes in the state: deep, green, and fed by snowmelt all summer. The rain that keeps people away is the same rain that keeps these falls running when everything else dries up.</p>
+
+  <div class="guides">
+    <article class="guide-card">
+      <img src="assets/falls-02.webp" alt="A clear forest swimming hole with a small cascade">
+      <div class="guide-body">
+        <h3>Falls No. 02 — The Deep Pool</h3>
+        <p class="region">Olympic Peninsula, WA</p>
+        <p class="facts"><span>🥾 1.1 mi round trip</span><span>Easy</span><span>Swim: yes, deep pool</span></p>
+        <div class="copies">
+          <div class="copies-label"><span>14 of 20 copies left</span><span>Then retired</span></div>
+          <div class="bar"><i style="width:70%"></i></div>
+          <div class="buy"><span class="price">$15</span><a class="btn" href="guide.html">View guide</a></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer><p>Quiet Falls · Visit quietly. Leave nothing but footprints.</p></footer>
+
+</body>
+</html>
