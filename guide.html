@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Falls No. 01 — The Fern Grotto · Quiet Falls</title>
+<style>
+  :root{ --forest:#1d2b22; --moss:#3c5a45; --fern:#6f9a7d; --cream:#f3efe4; --sand:#e5ddc8; --ink:#22271f; --accent:#c98f3d; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; color:var(--ink); background:var(--cream); line-height:1.6;}
+  header{display:flex; justify-content:space-between; align-items:center; padding:20px 32px; background:var(--forest);}
+  .logo{font-size:1.4rem; letter-spacing:.14em; color:#fff; text-decoration:none; font-variant:small-caps;}
+  nav a{color:#fff; text-decoration:none; margin-left:26px; font-size:.95rem;}
+  main{max-width:980px; margin:0 auto; padding:48px 32px 72px;}
+  .crumb{font-size:.88rem; color:#8a8d7c; margin-bottom:14px;}
+  h1{font-size:2.4rem; font-weight:normal; color:var(--forest); line-height:1.2;}
+  .region{letter-spacing:.08em; color:var(--fern); text-transform:uppercase; font-size:.9rem; margin:8px 0 24px;}
+  .hero-img{width:100%; border-radius:16px; display:block; margin-bottom:32px;}
+  .layout{display:grid; grid-template-columns:1fr 320px; gap:36px; align-items:start;}
+  @media (max-width:760px){ .layout{grid-template-columns:1fr;} }
+  h2{font-size:1.35rem; font-weight:normal; color:var(--forest); margin:26px 0 10px;}
+  p, li{color:#3d443a;}
+  ul{margin-left:20px;}
+  .buybox{background:#fff; border:1px solid #ddd5bf; border-radius:16px; padding:24px; position:sticky; top:20px;}
+  .buybox .price{font-size:1.8rem; color:var(--forest);}
+  .copies-label{font-size:.85rem; color:#4a5245; display:flex; justify-content:space-between; margin:14px 0 6px;}
+  .bar{height:8px; background:#e8e2cf; border-radius:99px; overflow:hidden; margin-bottom:18px;}
+  .bar i{display:block; height:100%; background:var(--accent);}
+  .btn{display:block; text-align:center; background:var(--forest); color:#fff; padding:13px 22px; border-radius:999px; text-decoration:none; font-size:1rem;}
+  .btn:hover{background:var(--moss);}
+  .fineprint{font-size:.82rem; color:#8a8d7c; margin-top:14px;}
+  .locked{background:var(--sand); border-radius:12px; padding:18px 20px; margin-top:10px;}
+  .locked p{font-size:.95rem;}
+  footer{background:var(--forest); color:#9db3a2; text-align:center; padding:30px 20px; font-size:.9rem;}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">Quiet Falls</a>
+  <nav><a href="index.html#guides">Guides</a><a href="index.html#journal">Journal</a></nav>
+</header>
+
+<main>
+  <p class="crumb"><a href="index.html#guides">Guides</a> / Falls No. 01</p>
+  <h1>Falls No. 01 — The Fern Grotto</h1>
+  <p class="region">North Cascades Foothills, WA</p>
+  <img class="hero-img" src="assets/falls-01.webp" alt="A waterfall inside a fern covered grotto">
+
+  <div class="layout">
+    <div>
+      <h2>About this spot</h2>
+      <p>A two-tier waterfall tucked into a grotto of ferns and moss, with a clear, cold pool at the base. The approach follows an unmarked route for the last stretch, which is exactly why it stays empty while the named falls down the road fill up by 10 AM.</p>
+
+      <h2>The trip at a glance</h2>
+      <ul>
+        <li><strong>Distance:</strong> 2.4 miles round trip</li>
+        <li><strong>Difficulty:</strong> Moderate — one steep, muddy section</li>
+        <li><strong>Swimming:</strong> Yes. Deep enough to plunge, cold all year</li>
+        <li><strong>Best season:</strong> May to September</li>
+        <li><strong>Crowds:</strong> You will likely have it to yourself</li>
+      </ul>
+
+      <h2>What the full guide includes</h2>
+      <div class="locked">
+        <p>🔒 Exact trailhead and parking directions, the unmarked turnoff described landmark by landmark, GPS coordinates, best photo angles, water depth notes by month, and the safety warnings for this specific spot. Delivered as a PDF the moment you check out.</p>
+      </div>
+
+      <h2>Before you go</h2>
+      <p>Every buyer agrees to the Quiet Promise: no geotagging, no sharing coordinates, leave no trace. If that doesn't work for you, this guide isn't for you — and that's fine.</p>
+    </div>
+
+    <aside class="buybox">
+      <span class="price">$19</span>
+      <div class="copies-label"><span>17 of 25 copies left</span><span>Then retired</span></div>
+      <div class="bar"><i style="width:68%"></i></div>
+      <!-- Checkout link goes here once payments are hooked up (Gumroad / Stripe). -->
+      <a class="btn" href="#" onclick="alert('Checkout hookup comes with the domain step — this button is a placeholder for now.'); return false;">Buy the guide</a>
+      <p class="fineprint">Instant PDF delivery. When the counter reaches zero this guide is retired permanently and never sold again.</p>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <p>Quiet Falls · Visit quietly. Leave nothing but footprints.</p>
+</footer>
+
+</body>
+</html>

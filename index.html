@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiet Falls — Hidden Waterfalls &amp; Swimming Holes of the Pacific Northwest</title>
+<meta name="description" content="A journal of hidden waterfalls and swimming holes. Each guide is sold to only a few people, then retired forever — so these places stay quiet.">
+<style>
+  :root{
+    --forest:#1d2b22; --moss:#3c5a45; --fern:#6f9a7d; --cream:#f3efe4; --sand:#e5ddc8;
+    --ink:#22271f; --accent:#c98f3d; --card:#ffffff;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; color:var(--ink); background:var(--cream); line-height:1.6;}
+  a{color:var(--moss);}
+  header{position:absolute; top:0; left:0; right:0; z-index:10; display:flex; justify-content:space-between; align-items:center; padding:20px 32px;}
+  .logo{font-size:1.5rem; letter-spacing:.14em; color:#fff; text-decoration:none; font-variant:small-caps;}
+  nav a{color:#fff; text-decoration:none; margin-left:26px; font-size:.95rem; letter-spacing:.06em;}
+  nav a:hover{text-decoration:underline;}
+  .hero{position:relative; min-height:88vh; display:flex; align-items:flex-end; background:url('assets/hero.webp') center/cover no-repeat;}
+  .hero::after{content:''; position:absolute; inset:0; background:linear-gradient(to top, rgba(20,30,22,.82) 0%, rgba(20,30,22,.15) 55%, rgba(20,30,22,.25) 100%);}
+  .hero-text{position:relative; z-index:2; padding:48px 32px; max-width:760px; color:#fff;}
+  .hero-text h1{font-size:clamp(2.2rem,5.5vw,3.8rem); line-height:1.12; font-weight:normal; margin-bottom:16px;}
+  .hero-text p{font-size:1.15rem; color:var(--sand); max-width:560px;}
+  .hero-badge{display:inline-block; border:1px solid var(--fern); color:#dff0e2; padding:5px 14px; border-radius:999px; font-size:.85rem; letter-spacing:.08em; margin-bottom:20px; background:rgba(29,43,34,.45);}
+  section{padding:72px 32px; max-width:1120px; margin:0 auto;}
+  h2{font-size:2rem; font-weight:normal; margin-bottom:12px; color:var(--forest);}
+  .section-intro{max-width:640px; color:#4a5245; margin-bottom:40px;}
+  .steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px;}
+  .step{background:var(--card); border:1px solid #ddd5bf; border-radius:14px; padding:26px;}
+  .step .num{font-size:2rem; color:var(--fern); display:block; margin-bottom:8px;}
+  .step h3{font-size:1.15rem; margin-bottom:8px; color:var(--forest);}
+  .step p{font-size:.95rem; color:#4a5245;}
+  .guides{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:28px;}
+  .guide-card{background:var(--card); border:1px solid #ddd5bf; border-radius:16px; overflow:hidden; display:flex; flex-direction:column;}
+  .guide-card img{width:100%; height:230px; object-fit:cover; display:block;}
+  .guide-body{padding:22px; display:flex; flex-direction:column; flex:1;}
+  .guide-body h3{font-size:1.3rem; font-weight:normal; color:var(--forest); margin-bottom:4px;}
+  .region{font-size:.85rem; letter-spacing:.08em; color:var(--fern); text-transform:uppercase; margin-bottom:12px;}
+  .facts{font-size:.92rem; color:#4a5245; margin-bottom:16px;}
+  .facts span{display:inline-block; margin-right:14px;}
+  .copies{margin-top:auto;}
+  .copies-label{font-size:.85rem; color:#4a5245; display:flex; justify-content:space-between; margin-bottom:6px;}
+  .bar{height:8px; background:#e8e2cf; border-radius:99px; overflow:hidden; margin-bottom:16px;}
+  .bar i{display:block; height:100%; background:var(--accent); border-radius:99px;}
+  .buy{display:flex; justify-content:space-between; align-items:center;}
+  .price{font-size:1.3rem; color:var(--forest);}
+  .btn{background:var(--forest); color:#fff; border:none; padding:11px 22px; border-radius:999px; font-family:inherit; font-size:.95rem; cursor:pointer; text-decoration:none; display:inline-block;}
+  .btn:hover{background:var(--moss);}
+  .btn.disabled{background:#a9a58f; cursor:default;}
+  .retired{position:relative;}
+  .retired img{filter:grayscale(70%) brightness(.75);}
+  .retired-tag{position:absolute; top:14px; left:14px; background:rgba(29,43,34,.85); color:var(--sand); padding:4px 12px; border-radius:999px; font-size:.8rem; letter-spacing:.1em;}
+  .promise{background:var(--forest); color:var(--sand);}
+  .promise-inner{max-width:1120px; margin:0 auto; padding:72px 32px;}
+  .promise h2{color:#fff;}
+  .promise-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; margin-top:32px;}
+  .promise-grid h3{color:var(--fern); font-size:1.05rem; margin-bottom:8px;}
+  .promise-grid p{font-size:.95rem;}
+  .posts{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px;}
+  .post{border-top:3px solid var(--fern); padding-top:16px;}
+  .post .date{font-size:.82rem; letter-spacing:.08em; color:#8a8d7c; text-transform:uppercase;}
+  .post h3{font-size:1.2rem; font-weight:normal; margin:8px 0;}
+  .post h3 a{color:var(--forest); text-decoration:none;}
+  .post h3 a:hover{text-decoration:underline;}
+  .post p{font-size:.95rem; color:#4a5245;}
+  .signup{background:var(--sand); border-radius:16px; padding:40px; text-align:center;}
+  .signup h2{margin-bottom:8px;}
+  .signup p{color:#4a5245; margin-bottom:22px;}
+  .signup form{display:flex; gap:10px; justify-content:center; flex-wrap:wrap;}
+  .signup input{padding:12px 16px; border:1px solid #c9c0a4; border-radius:999px; font-family:inherit; font-size:.95rem; width:min(340px,100%);}
+  footer{background:var(--forest); color:#9db3a2; text-align:center; padding:36px 20px; font-size:.9rem;}
+  footer .logo{color:#fff; display:block; margin-bottom:8px;}
+  @media (max-width:640px){ header{padding:16px 20px;} nav a{margin-left:14px;} section{padding:52px 20px;} }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">Quiet Falls</a>
+  <nav>
+    <a href="#guides">Guides</a>
+    <a href="#how">How It Works</a>
+    <a href="#journal">Journal</a>
+    <a href="#promise">The Promise</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-text">
+    <span class="hero-badge">PACIFIC NORTHWEST · EST. 2026</span>
+    <h1>Waterfalls worth keeping quiet.</h1>
+    <p>Quiet Falls is a journal of hidden waterfalls and swimming holes. Each guide is sold to only a handful of people, then retired forever, so these places never become the next crowded trailhead.</p>
+  </div>
+</div>
+
+<section id="how">
+  <h2>How it works</h2>
+  <p class="section-intro">Most guidebooks sell as many copies as possible. We do the opposite. Scarcity is the whole point: a place can only stay hidden if the directions stay rare.</p>
+  <div class="steps">
+    <div class="step">
+      <span class="num">01</span>
+      <h3>Pick a guide</h3>
+      <p>Each listing shows the region, hike distance, difficulty, and whether there's a swimming hole, but never the exact location. That stays secret until you buy.</p>
+    </div>
+    <div class="step">
+      <span class="num">02</span>
+      <h3>Only a few copies exist</h3>
+      <p>Every guide has a hard cap, usually 20 to 25 copies. When the counter hits zero, the guide is retired permanently. It is never restocked and never resold.</p>
+    </div>
+    <div class="step">
+      <span class="num">03</span>
+      <h3>Go, and keep it quiet</h3>
+      <p>Buyers agree to the Quiet Promise: no geotagging, no posting coordinates, no sharing the guide. Leave the place exactly as you found it.</p>
+    </div>
+  </div>
+</section>
+
+<section id="guides" style="padding-top:0;">
+  <h2>Current guides</h2>
+  <p class="section-intro">Listings are teasers on purpose. You get enough to know if the trip fits you, and nothing that gives the spot away.</p>
+  <div class="guides">
+
+    <article class="guide-card">
+      <img src="assets/falls-01.webp" alt="A waterfall inside a fern covered grotto">
+      <div class="guide-body">
+        <h3>Falls No. 01 — The Fern Grotto</h3>
+        <p class="region">North Cascades Foothills, WA</p>
+        <p class="facts"><span>🥾 2.4 mi round trip</span><span>Moderate</span><span>Swim: yes, cold</span></p>
+        <div class="copies">
+          <div class="copies-label"><span>17 of 25 copies left</span><span>Then retired</span></div>
+          <div class="bar"><i style="width:68%"></i></div>
+          <div class="buy"><span class="price">$19</span><a class="btn" href="guide.html">View guide</a></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="guide-card">
+      <img src="assets/falls-02.webp" alt="A clear forest swimming hole with a small cascade">
+      <div class="guide-body">
+        <h3>Falls No. 02 — The Deep Pool</h3>
+        <p class="region">Olympic Peninsula, WA</p>
+        <p class="facts"><span>🥾 1.1 mi round trip</span><span>Easy</span><span>Swim: yes, deep pool</span></p>
+        <div class="copies">
+          <div class="copies-label"><span>14 of 20 copies left</span><span>Then retired</span></div>
+          <div class="bar"><i style="width:70%"></i></div>
+          <div class="buy"><span class="price">$15</span><a class="btn" href="guide.html">View guide</a></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="guide-card retired">
+      <img src="assets/hero.webp" alt="A retired waterfall guide">
+      <span class="retired-tag">RETIRED</span>
+      <div class="guide-body">
+        <h3>Falls No. 00 — The First Falls</h3>
+        <p class="region">Mount Baker Area, WA</p>
+        <p class="facts"><span>🥾 3.8 mi round trip</span><span>Hard</span><span>Swim: no</span></p>
+        <div class="copies">
+          <div class="copies-label"><span>All 25 copies sold</span><span>Gone for good</span></div>
+          <div class="bar"><i style="width:0%"></i></div>
+          <div class="buy"><span class="price">$19</span><span class="btn disabled">Retired</span></div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<div class="promise" id="promise">
+  <div class="promise-inner">
+    <h2>The Quiet Promise</h2>
+    <p style="max-width:640px;">Every guide comes with the same agreement. It is simple, and it is the reason this site exists.</p>
+    <div class="promise-grid">
+      <div>
+        <h3>No geotags, ever</h3>
+        <p>Post the photo if you like, but never the location. No pins, no coordinates, no trail names that give it away.</p>
+      </div>
+      <div>
+        <h3>Leave no trace</h3>
+        <p>Pack out everything, stay on durable surfaces, and leave rocks, logs, and moss where they belong.</p>
+      </div>
+      <div>
+        <h3>Small footprints</h3>
+        <p>Go with a small group, go on a weekday if you can, and if you ever find a crowd there, that is a sign to turn around.</p>
+      </div>
+      <div>
+        <h3>Retired means retired</h3>
+        <p>When a guide sells out, it disappears from this site for good. The last copy sold is the last copy, period.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="journal">
+  <h2>From the journal</h2>
+  <p class="section-intro">Notes on finding these places, visiting them well, and why some spots should stay off the map.</p>
+  <div class="posts">
+    <article class="post">
+      <p class="date">Coming soon</p>
+      <h3><a href="#">Why I stopped geotagging waterfalls</a></h3>
+      <p>A favorite falls of mine went from empty to a line at the trailhead in one summer. This is what changed, and what I do differently now.</p>
+    </article>
+    <article class="post">
+      <p class="date">Coming soon</p>
+      <h3><a href="#">How a guide gets made</a></h3>
+      <p>Every listing here was visited in person, in the season listed, with the hike timed and the water checked. Here is the full process.</p>
+    </article>
+    <article class="post">
+      <p class="date">Coming soon</p>
+      <h3><a href="#">Cold water, real risks</a></h3>
+      <p>Northwest swimming holes are beautiful and genuinely dangerous. The safety basics every guide on this site repeats, in one place.</p>
+    </article>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="signup">
+    <h2>New guides sell out fast</h2>
+    <p>Join the list and you'll hear about new waterfalls before they're announced anywhere else. One email per release, no noise.</p>
+    <form onsubmit="event.preventDefault(); alert('Signup hookup comes with the domain step — this form is a placeholder for now.');">
+      <input type="email" placeholder="you@example.com" required>
+      <button class="btn" type="submit">Join the list</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <span class="logo">Quiet Falls</span>
+  <p>Hidden waterfalls &amp; swimming holes of the Pacific Northwest.<br>Visit quietly. Leave nothing but footprints.</p>
+</footer>
+
+</body>
+</html>
