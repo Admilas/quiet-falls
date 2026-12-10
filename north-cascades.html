@@ -23,6 +23,8 @@
   .guide-body h3{font-size:1.3rem; font-weight:normal; color:var(--forest); margin-bottom:4px;}
   .region{font-size:.85rem; letter-spacing:.08em; color:var(--fern); text-transform:uppercase; margin-bottom:12px;}
   .facts{font-size:.92rem; color:#4a5245; margin-bottom:16px;}
+  .ratings{display:flex; flex-wrap:wrap; gap:8px 16px; margin:-6px 0 14px; font-size:.88em; color:#5a5546;}
+  .ratings b{color:var(--accent); letter-spacing:2px; font-weight:600;}
   .tags{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:16px;}
   .tag{background:#eef2e6; border:1px solid #cfd8bd; color:var(--moss); font-size:.78rem; padding:3px 10px; border-radius:999px; white-space:nowrap;}
   .tag.status-open{background:#e3efe0; border-color:#a9c39a; color:var(--forest);}
@@ -77,6 +79,12 @@
           <span class="tag">👻 Extremely empty</span>
           <span class="tag">● Coming soon</span>
         </div>
+          <!-- RATINGS: serenity / fun / difficulty, 1-5 — edit the dots -->
+          <div class="ratings">
+            <span>🧘 Serenity <b>●●●●●</b></span>
+            <span>🎉 Fun <b>●●●●●</b></span>
+            <span>🥾 Difficulty <b>●●●●○</b></span>
+          </div>
         <div class="copies">
           <div class="copies-label"><span>20 copies total</span><span>Opens soon</span></div>
           <div class="bar"><i style="width:100%"></i></div>
